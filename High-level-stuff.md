@@ -1,9 +1,11 @@
 Add, Remove, Complete Todos
 
 checkboxes, strikeout task 
+
 able to comment/notes on task
 
 add reminders for tasks
+
 optional due dates
 
 repeatable/schedule tasks
