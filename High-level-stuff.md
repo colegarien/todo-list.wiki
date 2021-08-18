@@ -1,6 +1,6 @@
 Add, Remove, Complete Todos
 
-checkboxes, strikeout task 
+checking/strikeout task 
 
 able to comment/notes on task
 
